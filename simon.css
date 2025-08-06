@@ -1,0 +1,45 @@
+    body {
+        background-color: blue;
+        margin: 0;
+        padding: 0;
+        font-family: Arial, sans-serif;
+    }
+    
+    .miamor {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 1rem;
+    }
+    
+    img {
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+        display: block;
+        border-radius: 8px;
+        margin: 0 auto;
+    }
+    .button {
+        display: block;
+        margin: 0 auto;
+    }
+    a {
+        text-decoration: none;
+        text-emphasis-color: black;
+    }
+    
+    /* Optional: make layout adapt on larger screens */
+    @media (min-width: 768px) {
+        .miamor {
+            flex-direction: row;
+            justify-content: center;
+            gap: 1rem;
+        }
+    
+        .miamor img {
+            width: 60%;
+        }
+    }
+    
+
